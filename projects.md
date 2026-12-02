@@ -7,27 +7,18 @@ has_childen: true
 
 # Projects
 
-A mix of data science work and product/UX builds.
-
 ---
 
-## Product & UX
+### [Liver Patient Analysis](https://harshithasmj.github.io/projects/liver-patient-analysis.html)
+An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook.
 
-### WeatherWear
-A weather app that tells you what to wear, not just what the forecast is. It recommends clothing for the conditions and shows sunscreen and umbrella indicators, so you can decide at a glance before you leave the house.
+**Tools:** Python, Jupyter
+[View on GitHub](https://github.com/harshithasmj/LiverPatientAnalysis)
 
-**Focus:** UX design, product thinking
-[View on GitHub](https://github.com/harshithasmj/WeatherWear)
+### [Understanding Political Emotions via Causal Mediation Analysis](https://harshithasmj.github.io/projects/political-emotions-causal-mediation.html)
+Built an R simulation to test whether causal mediation methods recover true causal effects from non-randomized data. Applied the method to estimate how much of anxiety's effect on political attitudes runs through emotion using the framing dataset with propensity weighting.
 
-### GroundWork
-Information on your local representatives at your fingertips. GroundWork makes local politics easier to follow by putting who represents you in one accessible place.
-
-**Focus:** UX design, civic tech, product development
-[View on GitHub](https://github.com/harshithasmj/GroundWork)
-
----
-
-## Data Science
+**Tools:** R, Overleaf
 
 ### Stress-Testing Organizational Stability
 A scenario model that makes human capital risk measurable. It estimates how workforce attrition, leadership turnover, and revenue pressure affect an organization's financial exposure, and converts that into a 0-100 Stability Score with recommended intervention thresholds.
@@ -50,14 +41,10 @@ A machine learning model that identifies employees at risk of leaving, using str
 **Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 [View on GitHub](https://github.com/harshithasmj/Employee-Attrition)
 
-### MoMA Artists Analysis
-An analysis of the public Museum of Modern Art dataset on more than 15,000 artists, looking at patterns from nationality to age to understand which groups dominate the art world. Includes correlation coefficients, visualizations, and statistical analysis.
+### [MoMA Artists Analysis](https://harshithasmj.github.io/projects/moma-artists-analysis.html)
+An exploratory analysis of the Museum of Modern Art's public artist dataset (13,000+ artists with recorded biographies). I cleaned and engineered the data, built a nationality variable (American vs. non-American) and an age variable, and used distributions and correlations to examine who is represented in one of the world's major art collections. Gender stands out: of the 4,987 artists with a recorded gender, about 87% are male.
 
 **Tools:** R, R Markdown
 [View on GitHub](https://github.com/harshithasmj/Moma-Artists-Analysis) · [Read the full report](https://rpubs.com/harshithasmj/1137046)
 
-### Liver Patient Analysis
-An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook. Add one or two sentences here on your question, method, and main finding.
 
-**Tools:** Python, Jupyter
-[View on GitHub](https://github.com/harshithasmj/LiverPatientAnalysis)
