@@ -25,5 +25,7 @@ Senior at University of Texas at Austin studying Statistics and Data Science wit
 
 
 <center>Email: harshithasmj@gmail.com</center>
-<center>[Github](https://github.com/harshithasmj)</center>
-<center>[Linkedin](https://www.linkedin.com/in/harshitha-sriramoju-585822240/)</center>
+<p align="center">
+  <a href="https://github.com/harshithasmj">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/harshitha-sriramoju-585822240/">LinkedIn</a>
+</p>
