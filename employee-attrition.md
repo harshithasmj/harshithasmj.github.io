@@ -2,7 +2,7 @@
 title: Employee Attrition Prediction
 layout: default
 parent: Projects
-nav_order: 5
+nav_order: 4
 permalink: /projects/employee_attrition.html
 ---
 
