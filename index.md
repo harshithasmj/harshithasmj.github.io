@@ -2,6 +2,7 @@
 title: Projects
 layout: default
 nav_order: 1
+nav_exclude: true
 has_toc: false
 ---
 
