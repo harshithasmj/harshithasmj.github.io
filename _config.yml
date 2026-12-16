@@ -10,8 +10,10 @@ color_scheme: navy
 search_enabled: true
 heading_anchors: true
 
-aux_links:
-  GitHub:
-    - https://github.com/harshithasmj
+nav_external_links:
+  - title: LinkedIn
+    url: https://www.linkedin.com/in/YOUR-HANDLE
+  - title: GitHub
+    url: https://github.com/harshithasmj
 
 footer_content: "&copy; 2026 Harshitha SMJ"
