@@ -2,6 +2,7 @@
 title: Projects
 layout: default
 nav_order: 1
+has_toc: false
 ---
 
 # Statistics, Causal Inference, and Machine Learning Projects
@@ -46,5 +47,9 @@ An exploratory analysis of the Museum of Modern Art's public artist dataset (13,
 **Tools:** R, R Markdown
 [View on GitHub](https://github.com/harshithasmj/Moma-Artists-Analysis) · [Read the full report](https://rpubs.com/harshithasmj/1137046)
 
+---
+
 #### Extras
 - [Does Playing at Home Help in Tennis?](https://harshithasmj.github.io/SDS365Project/)
+
+---
