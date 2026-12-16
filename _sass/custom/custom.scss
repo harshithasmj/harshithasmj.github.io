@@ -1,50 +1,35 @@
-.side-bar {
-  border-right: none;
+.sidebar-photo, .sidebar-bio-text { display: none; }
 
-  .site-title,
-  .site-header {
-    color: #ffffff;
+@media (min-width: 50rem) {
+  .site-header { height: auto; min-height: 0; }
+
+  .site-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 1.5rem 1.5rem 0.5rem;
+    text-align: center;
+    font-size: 1rem;
   }
 
-  .navigation-list-link {
-    color: #c9d6f0;
-
-    &:hover { color: #ffffff; background-image: none; background-color: #14306b; }
-    &.active { color: #ffffff; font-weight: 600; background-color: #1b3f86; }
+  .sidebar-photo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 0.75rem;
   }
-}
 
-.site-header { background-color: #0a1f44; }
+  .sidebar-name { font-size: 1.2rem; font-weight: 700; }
 
-.search-input { color: #ffffff; }
-.search-input::placeholder { color: #9fb3dc; }
-
-.ascii-art {
-  font-family: "SFMono-Regular", Menlo, Consolas, monospace;
-  font-size: 0.7rem;
-  line-height: 1.15;
-  color: #9fb3dc;
-  background: none;
-  border: none;
-  padding: 0;
-  margin: 1rem 1.5rem 0;
-  white-space: pre;
-  overflow: hidden;
-}
-
-.ascii-caption {
-  color: #6f86b8;
-  font-size: 0.7rem;
-  margin: 0.25rem 1.5rem 1rem;
-}
-.ascii-page {
-  font-family: Menlo, Consolas, "Courier New", monospace;
-  font-size: 0.7rem;
-  line-height: 1.2;
-  color: #0a1f44;
-  background: none;
-  border: none;
-  padding: 0;
-  white-space: pre;
-  overflow-x: auto;
+  .sidebar-bio-text {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #666;
+  }
 }
