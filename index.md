@@ -27,7 +27,7 @@ A machine learning model that identifies employees at risk of leaving, using str
 - Evaluated with precision, recall, and F1-score rather than accuracy alone
 - Findings: overtime was the strongest predictor of attrition, lower tenure and income raised risk, and Random Forest gave the best balance of recall and precision
 
-**Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
+**Tools:** ![Python](https://img.shields.io/badge/Python-eeeeee?logo=python&logoColor=3776AB&style=flat-square), Pandas, Scikit-learn, Matplotlib, Seaborn
 
 [View on Colab](https://colab.research.google.com/drive/1erTl48VggbQT9I5h7QEiSl55e4YEWbt7?usp=sharing)
 
