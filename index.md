@@ -23,9 +23,10 @@ A machine learning model that identifies employees at risk of leaving, using str
 - Cleaned and encoded the data, and handled class imbalance with weighted models
 - Compared Logistic Regression, Decision Tree, and Random Forest
 - Evaluated with precision, recall, and F1-score rather than accuracy alone
-- **Findings:** overtime was the strongest predictor of attrition, lower tenure and income raised risk, and Random Forest gave the best balance of recall and precision
+- Findings: overtime was the strongest predictor of attrition, lower tenure and income raised risk, and Random Forest gave the best balance of recall and precision
 
 **Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
+
 [View on Colab](https://colab.research.google.com/drive/1erTl48VggbQT9I5h7QEiSl55e4YEWbt7?usp=sharing)
 
 ---
@@ -34,7 +35,7 @@ A machine learning model that identifies employees at risk of leaving, using str
 An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook.
 
 **Tools:** Python, Jupyter
-[View on GitHub](https://github.com/harshithasmj/LiverPatientAnalysis)
+[View on Colab](https://colab.research.google.com/drive/1Aicq3mxAuQOYcpYaox8MP-2OMEdk1A46?usp=sharing)
 
 ---
 
@@ -42,7 +43,6 @@ An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook.
 An exploratory analysis of the Museum of Modern Art's public artist dataset (13,000+ artists with recorded biographies). I cleaned and engineered the data, built a nationality variable (American vs. non-American) and an age variable, and used distributions and correlations to examine who is represented in one of the world's major art collections. Gender stands out: of the 4,987 artists with a recorded gender, about 87% are male.
 
 **Tools:** R, R Markdown
-[View on GitHub](https://github.com/harshithasmj/Moma-Artists-Analysis) · [Read the full report](https://rpubs.com/harshithasmj/1137046)
 
 ---
 
