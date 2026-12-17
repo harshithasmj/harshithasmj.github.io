@@ -35,7 +35,7 @@ A machine learning model that identifies employees at risk of leaving, using str
 ---
 
 ### Liver Patient Analysis
-An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook.
+An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook. I performed feature engineering, data preprocessing, dimensionality reduction, and logistic regression to predict whether a patient has liver disease.
 
 **Tools:** ![Python](https://img.shields.io/badge/Python-eeeeee?logo=python&logoColor=3776AB&style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-eeeeee?logo=jupyter&logoColor=F37626&style=flat-square)
 
