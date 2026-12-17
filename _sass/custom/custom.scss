@@ -73,14 +73,6 @@
     color: #ffffff !important;
   }
 
-  .side-bar .navigation-list-link:hover,
-  .side-bar .navigation-list-link.active,
-  .side-bar .nav-list-link:hover,
-  .side-bar .nav-list-link.active {
-    color: #ffffff !important;
-    background-color: rgba(255, 255, 255, 0.15);
-  }
-
   .side-bar .nav-list-expander svg {
     fill: #ffffff;
   }
@@ -114,13 +106,6 @@
     color: #ffffff !important;
     background-color: transparent;
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-  }
-
-  .side-bar a.nav-list-link.external:hover,
-  .side-bar .nav-list-item.external a:hover {
-    background-color: #ffffff;
-    color: #131f45 !important; /* navy text on white fill; match your sidebar navy */
-    transform: translateY(-1px);
   }
 
   .side-bar a.nav-list-link.external svg,
