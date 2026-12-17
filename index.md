@@ -10,10 +10,12 @@ has_toc: false
 
 ---
 
-### [Understanding Political Emotions via Causal Mediation Analysis](https://harshithasmj.github.io/projects/political-emotions-causal-mediation.html)
+### Understanding Political Emotions via Causal Mediation Analysis
 Built an R simulation to test whether causal mediation methods recover true causal effects from non-randomized data. Applied the method to estimate how much of anxiety's effect on political attitudes runs through emotion using the framing dataset with propensity weighting.
 
 **Tools:** R, Overleaf
+
+[View Project](https://harshithasmj.github.io/projects/political-emotions-causal-mediation.html)
 
 ---
 
@@ -31,18 +33,21 @@ A machine learning model that identifies employees at risk of leaving, using str
 
 ---
 
-### [Liver Patient Analysis](https://harshithasmj.github.io/projects/liver-patient-analysis.html)
+### Liver Patient Analysis
 An analysis of the ILPD (Indian Liver Patient Dataset) in a Jupyter notebook.
 
 **Tools:** Python, Jupyter
+
 [View on Colab](https://colab.research.google.com/drive/1Aicq3mxAuQOYcpYaox8MP-2OMEdk1A46?usp=sharing)
 
 ---
 
-### [MoMA Artists Analysis](https://rpubs.com/harshithasmj/1137046)
+### MoMA Artists Analysis
 An exploratory analysis of the Museum of Modern Art's public artist dataset (13,000+ artists with recorded biographies). I cleaned and engineered the data, built a nationality variable (American vs. non-American) and an age variable, and used distributions and correlations to examine who is represented in one of the world's major art collections. Gender stands out: of the 4,987 artists with a recorded gender, about 87% are male.
 
 **Tools:** R, R Markdown
+
+[View Project](https://rpubs.com/harshithasmj/1137046)
 
 ---
 
