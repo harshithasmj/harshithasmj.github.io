@@ -11,8 +11,6 @@ permalink: /projects/political-emotions-causal-mediation.html
 
 SDS Directed Reading Program, University of Texas at Austin  
 **Mentor:** Grace Guinan  
-**Tools:** R (`mediation` package), propensity score weighting, LaTeX  
-**Links:** [Presentation (PDF)](/assets/images/drp/drp-presentation.pdf)
 
 ---
 This research started with a curiosity to see if it was possible to understand human behavior and political attitudes via causal analysis.
@@ -27,9 +25,6 @@ When a news story makes people anxious and then moves them to act, did the story
 
 I simulated students with an economic advantage score that raises test scores. In a randomized trial, class size is assigned at random, so the comparison is fair. In an observational setting, more advantaged students are more likely to land in small classes, which creates a backdoor path and biases the estimate.
 
-![Causal diagram comparing a randomized trial, where class size has no backdoor path, with observational data, where economic advantage influences both class size and test score](/assets/images/drp/randomized-vs-observational-dag.png)
-*Figure 1. In observational data, economic advantage affects both who gets a small class and the test score.*
-
 Because I wrote the data-generating process, I know the true average treatment effect is 10 points. The naive observational estimate was 14, a bias of +4. **Propensity score weighting** (reweighting each student by the inverse probability of their treatment given economic advantage) brought it to 10.3.
 
 | | Randomized | Observational | Propensity weighted |
@@ -42,12 +37,6 @@ Because I wrote the data-generating process, I know the true average treatment e
 Next I added **teacher attention** as a mediator: smaller classes raise teacher attention, which raises scores. Mediation splits the total effect into an indirect part and a direct part:
 
 **Total effect = ACME (through the mediator) + ADE (direct)**
-
-![Diagram with class size pointing to test score directly (ADE) and through teacher attention (ACME)](/assets/images/drp/mediation-decomposition.png)
-*Figure 2. The total effect decomposes into the effect through the mediator and the direct effect.*
-
-![Causal diagram for the simulated classrooms with teacher attention highlighted as the mediator and economic advantage as the confounder](/assets/images/drp/classroom-dag.png)
-*Figure 3. Teacher attention is the mediator. Economic advantage confounds class size and test score.*
 
 ![Bar chart comparing true, biased, and propensity-weighted estimates of ACME, ADE, and total effect in the simulated classrooms](/assets/images/drp/mediation-simulated-classrooms.png)
 *Figure 4. True ACME 5.0, ADE 10.0, total 15.0. The unweighted estimates overstate the direct and total effects (11.7 and 16.4). Weighting recovers the ACME exactly (5.0) and lands close on the rest (9.4 and 14.4).*
@@ -66,9 +55,6 @@ Next I added **teacher attention** as a mediator: smaller classes raise teacher 
 | Mediator | `emo` | Anxiety score after reading |
 | Outcome | `cong_mesg` | Chose to send a message to Congress (0/1) |
 | Covariates | age, education, gender, income | Respondent characteristics |
-
-![Causal diagram for the framing experiment: treatment to emotion to outcome, with demographics affecting emotion and outcome](/assets/images/drp/framing-dag.png)
-*Figure 5. The causal model for the framing experiment.*
 
 ### Stress-testing the method on real data
 
