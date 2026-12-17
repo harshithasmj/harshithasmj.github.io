@@ -42,7 +42,7 @@ A machine learning model that identifies employees at risk of leaving, using str
 **Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 [View on GitHub](https://github.com/harshithasmj/Employee-Attrition)
 
-### [MoMA Artists Analysis](https://harshithasmj.github.io/projects/moma-artists-analysis.html)
+### [MoMA Artists Analysis](https://rpubs.com/harshithasmj/1137046)
 An exploratory analysis of the Museum of Modern Art's public artist dataset (13,000+ artists with recorded biographies). I cleaned and engineered the data, built a nationality variable (American vs. non-American) and an age variable, and used distributions and correlations to examine who is represented in one of the world's major art collections. Gender stands out: of the 4,987 artists with a recorded gender, about 87% are male.
 
 **Tools:** R, R Markdown
